@@ -315,8 +315,8 @@ Grupo **Javacessíveis** — Turma 102.
 | Nome | RA | Responsabilidade |
 |------|----|------------------|
 | Isadora Souza Lima Zanni | 26011635 | Front-end |
-| Raphael Tose Coelho | 26008198 | Front-end |
-| Lorena Marques Oliveira | 26894972 | Back-end |
+| Raphael Tose Coelho | 26008198 | Back-end |
+| Lorena Marques Oliveira | 26894972 | Front-end |
 | Pedro Andrade de Figueiredo | 26010179 | Design e Documentação |
 | Yann Coelho Amaro | 26021255 | Design e Documentação |
 
