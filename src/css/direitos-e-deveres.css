@@ -1,8 +1,3 @@
-/* =========================
-   CONCEITOS E SITUAÇÕES
-   Os estilos gerais estão em style.css.
-   ========================= */
-
 .direitos-conceitos,
 .direitos-situacoes {
     padding-block: clamp(48px, 6vw, 80px);
@@ -95,11 +90,6 @@
     color: var(--verde-escuro);
     font-weight: 600;
 }
-
-/* =========================
-   LINHA DO TEMPO
-   Botões + divs. O JavaScript controla a abertura.
-   ========================= */
 
 .direitos-historia {
     padding-block: clamp(48px, 6vw, 80px);
@@ -309,4 +299,17 @@
     .direitos-cards {
         grid-template-columns: minmax(0, 1fr);
     }
+}
+
+/* Ajustes de layout para telas menores. */
+
+.evento-botao { cursor: pointer; }
+.evento-conteudo[hidden] { display: none; }
+@media (max-width: 760px) {
+    .linha-tempo { padding-left: 0; }
+    .evento-card { min-width: 0; }
+}
+@media (max-width: 540px) {
+    .evento-resumo, .evento-conteudo { padding-inline: 18px; }
+    .evento-botao { width: calc(100% - 36px); margin-inline: 18px; }
 }

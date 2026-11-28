@@ -4,37 +4,37 @@
 const gabarito = [
     {
         "resposta": 0,
-        "explicacao": "A Constituição, no artigo 14, § 1º, prevê voto e alistamento facultativos para jovens de 16 e 17 anos.",
+        "explicacao": "A Constituição diz que jovens de 16 e 17 anos podem tirar o título e votar, mas não são obrigados.",
         "link": "leis/constituicao.html",
         "lei": "Constituição Federal"
     },
     {
         "resposta": 1,
-        "explicacao": "O artigo 53 do ECA reconhece o direito de contestar critérios avaliativos e recorrer às instâncias escolares superiores.",
+        "explicacao": "O artigo 53 do ECA garante que o estudante possa questionar a avaliação e pedir que a direção ou outro responsável da escola reveja a decisão.",
         "link": "leis/eca.html",
         "lei": "Estatuto da Criança e do Adolescente"
     },
     {
         "resposta": 2,
-        "explicacao": "A intimidação sistemática é caracterizada pela intenção e repetição. Outras formas de agressão também merecem acolhimento e atenção.",
+        "explicacao": "Para ser considerado bullying, é preciso haver intenção de intimidar e repetição. Mesmo uma agressão isolada deve ser levada a sério.",
         "link": "leis/bullying.html",
         "lei": "Proteção contra o bullying"
     },
     {
         "resposta": 1,
-        "explicacao": "O artigo 7º prevê proteção de privacidade e dados por padrão, desde a concepção dos produtos e serviços abrangidos.",
+        "explicacao": "O artigo 7º exige que os serviços digitais adotem configurações de privacidade e segurança desde o começo.",
         "link": "leis/eca-digital.html",
         "lei": "ECA Digital"
     },
     {
         "resposta": 0,
-        "explicacao": "O artigo 49 trata das contratações fora do estabelecimento comercial. Seu prazo é contado da assinatura ou do recebimento do produto ou serviço.",
+        "explicacao": "O artigo 49 permite desistir de compras feitas fora da loja física em até sete dias. O prazo começa na assinatura ou no recebimento do produto ou serviço.",
         "link": "leis/consumidor.html",
         "lei": "Código de Defesa do Consumidor"
     },
     {
         "resposta": 2,
-        "explicacao": "O artigo 28, § 1º, da LBI proíbe a cobrança adicional pelas medidas de inclusão nele previstas.",
+        "explicacao": "A Lei Brasileira de Inclusão proíbe escolas particulares de cobrar a mais pelos recursos de inclusão previstos no artigo 28.",
         "link": "leis/inclusao.html",
         "lei": "Lei Brasileira de Inclusão"
     },
@@ -46,7 +46,7 @@ const gabarito = [
     },
     {
         "resposta": 2,
-        "explicacao": "O artigo 7º reconhece essas cinco formas de violência. Buscar orientação não exige esperar uma agressão física.",
+        "explicacao": "A Lei Maria da Penha reconhece cinco formas de violência: física, psicológica, sexual, patrimonial e moral. Não é preciso esperar uma agressão física para pedir ajuda.",
         "link": "leis/maria-da-penha.html",
         "lei": "Lei Maria da Penha"
     }
@@ -139,11 +139,11 @@ function corrigirQuiz(evento) {
     statusQuiz.textContent = "Quiz corrigido. As explicações estão abaixo de cada pergunta.";
     pontuacaoQuiz.textContent = acertos + " de " + gabarito.length + " acertos";
     if (acertos === gabarito.length) {
-        mensagemQuiz.textContent = "Você conectou todas as ideias! Continue explorando as fontes e leve essas perguntas para as conversas do dia a dia.";
+        mensagemQuiz.textContent = "Você acertou todas! Continue conhecendo seus direitos.";
     } else if (acertos >= 5) {
-        mensagemQuiz.textContent = "Você já reconhece muitas dessas situações. Revise as explicações e explore os temas que ainda despertam dúvidas.";
+        mensagemQuiz.textContent = "Você reconheceu várias situações. Leia as explicações das perguntas que errou.";
     } else {
-        mensagemQuiz.textContent = "Este é um ponto de partida. Leia as explicações, visite as páginas indicadas e tente de novo quando quiser.";
+        mensagemQuiz.textContent = "Tudo bem errar. Leia as explicações e tente novamente quando quiser.";
     }
     resultadoQuiz.hidden = false;
     resultadoQuiz.focus();
@@ -166,16 +166,20 @@ function reiniciarQuiz() {
     botaoCorrigir.disabled = false;
     resultadoQuiz.hidden = true;
     atualizarProgresso();
-    formularioQuiz.querySelector("input").focus();
+    const primeiroCampo = formularioQuiz.querySelector("input");
+    if (primeiroCampo) primeiroCampo.focus();
 }
 
 if (formularioQuiz) {
     formularioQuiz.hidden = false;
     atualizarProgresso();
     formularioQuiz.addEventListener("change", function (evento) {
-        evento.target.closest(".quiz-questao").classList.remove("sem-resposta");
+        const questao = evento.target.closest(".quiz-questao");
+        if (questao) questao.classList.remove("sem-resposta");
         atualizarProgresso();
     });
     formularioQuiz.addEventListener("submit", corrigirQuiz);
-    botaoReiniciar.addEventListener("click", reiniciarQuiz);
+    if (botaoReiniciar) {
+        botaoReiniciar.addEventListener("click", reiniciarQuiz);
+    }
 }

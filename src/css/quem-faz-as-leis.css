@@ -23,6 +23,7 @@
     font-size: 0.82rem;
 }
 
+/* Etapas simplificadas do caminho de uma proposta de lei. */
 .processo-lista {
     position: relative;
     display: flex;
@@ -72,4 +73,13 @@
         gap: 18px;
         padding: 24px;
     }
+}
+
+/* Ajustes de layout para telas menores. */
+
+.processo-etapa { min-width: 0; }
+.processo-etapa h3 { overflow-wrap: anywhere; }
+@media (max-width: 760px) {
+    .processo-lista { gap: 16px; }
+    .processo-etapa { gap: 18px; }
 }

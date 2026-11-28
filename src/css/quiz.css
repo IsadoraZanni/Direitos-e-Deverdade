@@ -144,3 +144,9 @@
         padding: 24px;
     }
 }
+
+/* Ajustes de layout para telas menores. */
+
+.quiz-questao:focus-within { border-color: var(--verde); }
+.quiz-alternativa input:focus-visible { outline-offset: 4px; }
+.quiz-feedback a { font-weight: 700; }

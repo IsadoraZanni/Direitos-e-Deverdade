@@ -1,9 +1,6 @@
 "use strict";
 
-// =========================
-// BUSCA E FILTRO DAS LEIS
-// Os cards já estão no HTML e funcionam sem JavaScript.
-// =========================
+// A busca e os filtros alteram apenas a exibição dos cards já presentes no HTML.
 
 const formularioBusca = document.getElementById("formulario-busca");
 const campoBusca = document.getElementById("busca-leis");
@@ -19,6 +16,7 @@ function normalizarTexto(texto) {
 }
 
 function filtrarLeis() {
+    if (!campoBusca || !filtroCategoria || !resultadoBusca || !nenhumResultado) return;
     const busca = normalizarTexto(campoBusca.value);
     const categoria = filtroCategoria.value;
     let quantidade = 0;
@@ -54,10 +52,12 @@ if (formularioBusca) {
     campoBusca.addEventListener("input", filtrarLeis);
     filtroCategoria.addEventListener("change", filtrarLeis);
 
-    botaoLimpar.addEventListener("click", function () {
-        campoBusca.value = "";
-        filtroCategoria.value = "todos";
-        filtrarLeis();
-        campoBusca.focus();
-    });
+    if (botaoLimpar) {
+        botaoLimpar.addEventListener("click", function () {
+            campoBusca.value = "";
+            filtroCategoria.value = "todos";
+            filtrarLeis();
+            campoBusca.focus();
+        });
+    }
 }

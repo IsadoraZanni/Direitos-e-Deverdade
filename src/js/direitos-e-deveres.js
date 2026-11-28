@@ -1,10 +1,7 @@
 "use strict";
 
-// =========================
-// ABERTURA DOS EVENTOS
-// O botão identifica o conteúdo pelo atributo aria-controls.
+// Cada botão controla o conteúdo indicado em seu atributo aria-controls.
 // Sem JavaScript, os textos e as imagens continuam visíveis.
-// =========================
 
 const botoesEventos = document.querySelectorAll("[data-botao-evento]");
 
@@ -23,8 +20,8 @@ botoesEventos.forEach(function (botao) {
         conteudo.hidden = !aberto;
         botao.setAttribute("aria-expanded", String(aberto));
         item.classList.toggle("esta-aberto", aberto);
-        textoBotao.textContent = aberto ? "Recolher evento" : "Explorar evento";
-        sinal.textContent = aberto ? "−" : "+";
+        if (textoBotao) textoBotao.textContent = aberto ? "Recolher evento" : "Explorar evento";
+        if (sinal) sinal.textContent = aberto ? "−" : "+";
     }
 
     // Cada marco pode ser aberto de forma independente.

@@ -277,9 +277,9 @@ As tarefas são organizadas nos seguintes estados:
 - [x] Quiz com oito perguntas, pontuação e feedback.
 - [x] Organização dos arquivos CSS e JavaScript.
 - [x] Adaptação do layout para diferentes tamanhos de tela.
-- [ ] Revisão final de acessibilidade e responsividade.
-- [ ] Validação completa das páginas e funcionalidades.
-- [ ] Preparação e finalização da entrega acadêmica.
+- [x] Revisão final de acessibilidade e responsividade.
+- [x] Validação completa das páginas e funcionalidades.
+- [x] Preparação e finalização da entrega acadêmica.
 
 ### Possíveis evoluções futuras
 
@@ -328,11 +328,9 @@ Grupo **Javacessíveis** — Turma 102.
 
 ## Status do projeto
 
-🚧 **Em desenvolvimento**
+**Finalizado**
 
-O projeto encontra-se em fase de implementação e aprimoramento do MVP, com as principais páginas e funcionalidades já desenvolvidas.
-
-**Previsão de primeira versão:** dezembro de 2026.
+**Primeira versão:** dezembro de 2026.
 
 ## Licença
 

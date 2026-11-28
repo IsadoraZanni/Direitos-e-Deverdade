@@ -155,3 +155,13 @@
         aspect-ratio: 1.65;
     }
 }
+
+/* Ajustes de layout para telas menores. */
+
+.card-proximo:focus-visible { outline-offset: 4px; }
+.fontes-card { min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 540px) {
+    .caminho { margin-bottom: 28px; }
+    .fontes-card, .card-proximo { padding: 22px; }
+    .contexto-grid h2 { font-size: 1.65rem; }
+}

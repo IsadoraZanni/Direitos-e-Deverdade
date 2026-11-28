@@ -1,5 +1,6 @@
 /* Biblioteca de leis: cards, busca e filtros. */
 
+/* Grade de leis e cartões filtrados pela busca. */
 .grade-leis {
     display: grid;
     grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -168,4 +169,16 @@
         min-width: 0;
         flex-basis: 100%;
     }
+}
+
+/* Ajustes de layout para telas menores. */
+
+.lei-card { min-height: 100%; }
+.lei-card h3 a:focus-visible { outline-offset: 4px; }
+@media (max-width: 760px) {
+    .grade-leis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+    .grade-leis { grid-template-columns: minmax(0, 1fr); }
+    .busca-leis { align-items: stretch; }
 }
