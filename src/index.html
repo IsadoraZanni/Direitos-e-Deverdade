@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Aprenda sobre direitos e deveres, leis brasileiras, cidadania e serviços de apoio com explicações simples e exemplos do dia a dia.">
+        <meta name="theme-color" content="#173b2c">
+        <title>Direitos e Deverdade | Entenda seus direitos e as leis brasileiras</title>
+        <link rel="icon" href="../assets/icones/favicon.png" type="image/png">
+        <link rel="stylesheet" href="css/style.css">
+        <script src="js/main.js" defer> </script>
+    </head>
+
+    <body id="pagina-inicio" data-pagina="inicio">  <!--Começo do corpo da página-->
+        <!-- Aqui fazemos o cabeçalho e o menu de navegação entre as páginas-->
+        <a class="pular-conteudo" href="#conteudo-principal"> Pular para o conteúdo</a> 
+        <header class="cabecalho" id="cabecalho">
+            <div class="container cabecalho-conteudo">
+                <!--logo que leva de volta para o início-->
+                <a class="logo" id="logo-cabecalho" href="index.html">
+                    Direitos
+                    <span>&amp;</span>
+                    Deverdade.
+                </a>
+                <!--botão do menu para telas menores (mobile)-->
+                <button class="botao-menu" id="botao-menu" type="button" aria-expanded="true" aria-controls="navegacao-principal" hidden>
+                    Menu
+                    <span aria-hidden="true">☰</span>
+                </button>
+                <!--links de navegação entre as páginas do site-->
+                <nav class="navegacao" id="navegacao-principal" aria-label="Navegação principal">
+                    <a class="ativo" id="link-inicio" href="index.html" aria-current="page"> Início </a>
+                    <a id="link-direitos-e-deveres" href="pages/direitos-e-deveres.html"> Direitos e Deveres</a>
+                    <a id="link-conheca-as-leis" href="pages/conheca-as-leis.html"> Conheça as Leis </a>
+                    <a id="link-quem-faz-as-leis" href="pages/quem-faz-as-leis.html"> Quem faz as leis? </a>
+                    <a id="link-como-usar-seus-direitos" href="pages/como-usar-seus-direitos.html"> Como usar seus direitos </a>
+                    <a class="botao-quiz" id="link-quiz" href="pages/quiz.html"> Quiz</a>
+                </nav>
+            </div>
+        </header>
+        <!--Aqui temos o conteúdo principal da página, temos aqui o link de acessibilidade de "pular para o conteúdo"-->
+        <main id="conteudo-principal">
+            <!--Aqui é a seção de abertura que é vinculada ao titulo da pagina para os leitores-->
+            <section class="hero" id="introducao" aria-labelledby="titulo-pagina">
+                <!--conteiner em grid para dividir o texto da esquerda e a imagem da direita-->
+                <div class="container hero-grid">
+                    <!--essa é a coluna da esquerda-->
+                    <div class="hero-texto">
+                        <!--rotulo-->
+                        <p class="rotulo">EDUCAÇÃO CIDADÃ</p>
+                        <!--titulo principal-->
+                        <h1 id="titulo-pagina">
+                            Seus direitos.
+                            <!--destaque em verde-->
+                            <span class="verde">Seus deveres.</span>
+                            <span>Seu lugar no mundo.</span>
+                        </h1>
+                        <!--explicando o propósito do site-->
+                        <p class="descricao">
+                            Entenda o que a lei garante e saiba onde procurar ajuda. 
+                        </p>
+                        <!--botões-->
+                        <div class="acoes">
+                            <a class="link-secundario" href="pages/quiz.html"> Testar meus conhecimentos ↗</a>
+                        </div>
+                        <!--observação de acesso gratuito-->
+                        <p class="observacao">
+                            <span class="check" aria-hidden="true"> ✓ </span>
+                            Acesso gratuito e sem cadastro.
+                        </p>
+                    </div>
+                    <!--essa é a coluna da direita com destaque visual e imagem-->
+                    <div class="hero-visual">
+                        <h2>
+                            Quem cuida
+                            <em>das leis e dos serviços</em>
+                            públicos?
+                        </h2>
+                        <!--link com prévia de imagem para a página de quem faz as leis-->
+                        <a class="preview" href="pages/quem-faz-as-leis.html">
+                            <img src="../assets/imagens/foto-home-abertura.webp" alt="Reunião no Congresso Nacional, onde deputados e senadores discutem propostas de lei." width="1280" height="852" fetchpriority="high" decoding="async">
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!--seção com os cards dos principais temas do site-->
+            <section class="secao explorar" id="explorar" aria-labelledby="titulo-explorar">
+                <div class="container">
+                    <!--cabeçalho da seção-->
+                    <div class="cabecalho-secao">
+                        <div>
+                            <h2 id="titulo-explorar">
+                                Por onde você quer começar?
+                            </h2>
+                        </div>
+                    </div>
+                    <!--grade com os 4 cards de navegação por tema-->
+                    <div class="grade-temas">
+                        <!--card 01: direitos e deveres-->
+                        <a class="card-tema" href="pages/direitos-e-deveres.html">
+                            <span class="numero-tema" aria-hidden="true"> 01 </span>
+                            <h3>Direitos e deveres</h3>
+                            <p>Saiba o que são direitos e deveres e veja exemplos do dia a dia.</p>
+                            <span class="card-acao"> Começar a explorar <span aria-hidden="true">↗</span>
+                            </span>
+                        </a>
+                        <!--card 02: conheça as leis-->
+                        <a class="card-tema" href="pages/conheca-as-leis.html">
+                            <span class="numero-tema" aria-hidden="true"> 02 </span>
+                            <h3>Conheça as leis</h3>
+                            <p>Oito assuntos que mostram quando uma lei pode ajudar você.</p>
+                            <span class="card-acao"> Encontrar um tema <span aria-hidden="true">↗</span>
+                            </span>
+                        </a>
+                        <!--card 03: quem faz as leis-->
+                        <a class="card-tema" href="pages/quem-faz-as-leis.html">
+                            <span class="numero-tema" aria-hidden="true"> 03 </span>
+                            <h3>Quem faz as leis?</h3>
+                            <p>Saiba quem cria as leis, quem governa e quem julga.</p>
+                            <span class="card-acao"> Entender o processo <span aria-hidden="true">↗</span>
+                            </span>
+                        </a>
+                        <!--card 04: como usar seus direitos-->
+                        <a class="card-tema" href="pages/como-usar-seus-direitos.html">
+                            <span class="numero-tema" aria-hidden="true"> 04 </span>
+                            <h3>Como usar seus direitos</h3>
+                            <p>Veja o que fazer, que informações guardar e onde pedir ajuda.</p>
+                            <span class="card-acao"> Conhecer os caminhos <span aria-hidden="true">↗</span>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </section>
+            <!--seção com imagem e exemplo prático de cidadania no cotidiano-->
+            <section class="secao fundo-suave" id="cidadania-cotidiano" aria-labelledby="titulo-cotidiano">
+                <!--conteiner dividido entre imagem na esquerda e texto na direita-->
+                <div class="container bloco-dividido">
+                    <!--imagem ilustrativa com legenda e link para créditos-->
+                    <figure class="foto-editorial">
+                        <img src="../assets/imagens/foto-home-comunidade.png" alt="Horta comunitária em espaço urbano." width="1280" height="960" loading="lazy" decoding="async">
+                        <figcaption>Horta comunitária em espaço urbano.
+                            <a href="pages/creditos-imagens.html#credito-home-comunidade">Créditos da foto</a>.
+                        </figcaption>
+                    </figure>
+                    <!--texto explicativo sobre o Estatuto da Cidade-->
+                    <div>
+                        <h2 id="titulo-cotidiano">
+                            Informação para o dia a dia
+                        </h2>
+                        <p>
+                            Saber quais são seus direitos ajuda você a reconhecer quando algo está errado e onde pedir ajuda.
+                        </p>
+                        <p>
+                            O Estatuto da Cidade (Lei nº 10.257/2001) determina que os espaços urbanos atendam às necessidades da população. Em algumas cidades, terrenos podem ser usados em projetos comunitários, seguindo as regras locais.
+                        </p>
+                        <a class="link-secundario" href="pages/direitos-e-deveres.html"> Entender direitos e deveres → </a>
+                    </div>
+                </div>
+            </section>
+            <!--faixa final convidando o visitante a fazer o quiz ou explorar as leis-->
+            <section class="faixa-continuar" id="continuar" aria-labelledby="titulo-continuar">
+                <div class="container faixa-grid">
+                    <div>
+                        <h2 id="titulo-continuar">Teste seus conhecimentos sobre direitos e cidadania.</h2>
+                        <p>Oito situações e oito perguntas.</p>
+                    </div>
+                    <!--botões de ação-->
+                    <div class="acoes">
+                        <a class="botao-principal" href="pages/quiz.html"> Começar o quiz <span aria-hidden="true">→</span></a>
+                        <a class="link-secundario" href="pages/conheca-as-leis.html"> Explorar as leis ↗ </a>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!--rodapé da página com logo, links úteis e aviso educacional-->
+        <footer class="rodape" id="rodape">
+            <div class="container rodape-conteudo">
+                <div>
+                    <a class="logo" id="logo-rodape" href="index.html">
+                        Direitos
+                        <span>&amp;</span>
+                        Deverdade.
+                    </a>
+                    <p>Informação clara para conhecer seus direitos e saber como agir.</p>
+                </div>
+                <!--links rápidos do rodapé-->
+                <div class="rodape-links">
+                    <a href="pages/creditos-imagens.html">Créditos das imagens</a>
+                    <a href="pages/conheca-as-leis.html">Conheça as leis</a>
+                    <a href="pages/como-usar-seus-direitos.html">Onde buscar apoio</a>
+                    <a href="#cabecalho">Voltar ao topo ↑</a>
+                </div>
+            </div>
+            <!--nota informativa no final do rodapé-->
+            <div class="container rodape-nota">
+                <p>
+                    Projeto educacional. Consulte as fontes oficiais para conferir o texto completo das leis.
+                </p>
+            </div>
+        </footer>
+    </body>
+</html>
